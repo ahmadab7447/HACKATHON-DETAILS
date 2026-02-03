@@ -1,0 +1,12 @@
+1) load train and test files
+
+2) selecting the best models
+
+3) hyperparameter tunning
+
+4) experiment tracking
+
+
+5) select best and light weight models
+
+6) model dumping

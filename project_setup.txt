@@ -1,0 +1,43 @@
+
+1) create a venv - python -m venv venv
+2) requirements.txt
+3) setup.py - project management
+4) logger.py - for tracking steps of the functions used or project 
+Basically logging the project
+
+5)custom_exception.py - preparing our own exception files
+
+
+then also see which folder are normal folders and which are packages
+
+6) templates - for html and css files 
+
+7) static - javascript , css files
+
+8) pipeline (folder)
+
+9) notebook
+
+10) config - paths , parameters
+
+11) utils - helper or big functions
+
+12).gitignore
+
+
+13) README.md
+
+14) docs
+
+for building the project - pip install -e .
+
+
+
+
+
+
+
+
+
+
+

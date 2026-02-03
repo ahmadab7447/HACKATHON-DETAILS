@@ -1,0 +1,18 @@
+
+Loading the data from resources -
+
+1) Flat files
+
+2) Kaggle 
+
+3) Databases - 
+
+a)MongoDB
+
+b)SQL Server
+
+c) GCP Buckets
+
+d) Amazon S3 Buckets
+
+4) Other libraries and websites

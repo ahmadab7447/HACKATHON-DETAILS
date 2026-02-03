@@ -1,0 +1,24 @@
+
+1) loading the data 
+
+data / raw - all imported files
+
+data / preprocessed - preprocess train and test files 
+
+
+2) preparing the data frame
+
+3) applying preprocessing steps -
+
+a) nulls
+b) duplicating values
+c) info and describe
+d) multi - collinearity
+e) skewness
+f) balanced - data
+
+4) splitting the train test files
+
+5) converting back them into .csv format
+
+
